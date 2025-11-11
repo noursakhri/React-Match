@@ -1,0 +1,17 @@
+1. Installer Node.js
+
+React nécessite Node.js pour fonctionner, car il utilise npm (Node Package Manager) ou yarn pour gérer les dépendances.
+Téléchargez et installez Node.js depuis le site officiel.
+Après installation, vérifiez la version installée via ces commandes dans un terminal :
+bash
+Copier le code
+node -v
+npm -v
+2) installer vs code 
+3. Configurer un projet React
+Ouvrez un terminal.
+npm install
+
+npx create-react-app my-app
+cd my-app
+npm start 
